@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "elytraswap",
+	"version": "${version}",
+	"name": "ElytraSwap",
+	"description": "Quickly swap between your elytra and chestplate with a keybind!",
+	"authors": [
+		"meqxsdev"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "MIT",
+	"icon": "assets/elytraswap/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"me.meqxsdev.elytraswap.ElytraSwapClient"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"fabric-api": "*",
+		"minecraft": "~1.21.4",
+		"java": ">=21"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
